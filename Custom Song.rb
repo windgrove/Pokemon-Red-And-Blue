@@ -1,10 +1,13 @@
-# Pokemon-Red-And-Blue
 # Pokémon Theme Song Melody (Main Phrase)
-use_bpm 170
+use_bpm 187
 use_synth :saw
-melody = "C:/Users/windgrove_daniel/Downloads/Audacity/Pokémon Red Blue Title Theme (simplified) - EASY Piano Tutorial.wav"
+melody1 = "C:/Users/windgrove_daniel/Downloads/Audacity/Pokémon Red  Blue Music Opening Theme.wav"
+melody2 = "C:/Users/windgrove_daniel/Downloads/Audacity/Pokémon Red Blue Title Theme (simplified) - EASY Piano Tutorial.wav"
+
 
 live_loop :pokemon_red_and_blue do
+  sample melody1, amp: 1.5
+  sleep 40
   play :g4
   sleep 1.5
   play :g4
@@ -97,7 +100,7 @@ live_loop :pokemon_red_and_blue do
   sleep 0.8
   play :d5, sustain: 1.1
   sleep 4.5
-  sample melody, amp: 3
+  sample melody2, amp: 3
   sleep 14
   play :b4, sustain: 1
   sleep 1.5
@@ -173,6 +176,6 @@ live_loop :pokemon_red_and_blue do
   sleep 0.5
   play :a3
   sleep 0.5
-  play :g3, sustain: 3
-  
+  play :g3, sustain: 3.5
+  sleep 20
 end
